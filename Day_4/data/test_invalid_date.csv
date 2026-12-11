@@ -1,0 +1,2 @@
+date,well_id,oil_rate_bpd,pressure_psi,downtime_hours
+wrong-date,W1,100,2000,2
